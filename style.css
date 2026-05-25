@@ -1,0 +1,19 @@
+.card {
+    transition: transform 0.3s;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px #9905051a;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+h1 {
+    font-weight: 700;
+    color: #000000;
+}
+
+#results {
+    margin-top: 30px;
+}
